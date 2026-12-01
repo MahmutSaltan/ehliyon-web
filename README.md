@@ -1,5 +1,8 @@
-# Ehliyon web sayfaları
+# Ehliyon
 
-App Store için Destek, Gizlilik Politikası, KVKK ve Kullanım Koşulları sayfaları. Herkese açık ayrı bir GitHub deposuna (ör. `ehliyon-web`) bu klasörün içeriği konur ve Settings > Pages > "Deploy from a branch" (main, / root) açılır.
+Ehliyon: Ehliyet Sınavı 2027 uygulamasının destek ve yasal sayfaları.
 
-Yayına almadan önce köşeli parantezli yerleri ve e-posta adresini doldur. Adres değişirse `src/lib/links.ts` içindeki `SITE` ve `SUPPORT_EMAIL` de güncellenir.
+- [Destek ve sık sorulan sorular](https://mahmutsaltan.github.io/ehliyon-web/destek.html)
+- [Gizlilik Politikası](https://mahmutsaltan.github.io/ehliyon-web/gizlilik.html)
+- [KVKK Aydınlatma Metni](https://mahmutsaltan.github.io/ehliyon-web/kvkk.html)
+- [Kullanım Koşulları](https://mahmutsaltan.github.io/ehliyon-web/kosullar.html)
